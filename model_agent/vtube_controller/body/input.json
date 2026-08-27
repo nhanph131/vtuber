@@ -1,0 +1,7 @@
+{
+    "actions": [
+        {"part": "eyes", "intent": "blink", "side": "both", "intensity": 0.5},
+        {"part": "mouth", "intent": "open", "intensity": 0.8},
+        {"part": "face", "intent": "nod", "intensity": 0.9}
+    ]
+}

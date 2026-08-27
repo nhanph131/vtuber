@@ -1,0 +1,14 @@
+{
+  "id": 23,
+  "text": "Cyrene...",
+  "input_mode": "text",
+  "confidence": 0.98,
+  "intent": null,
+  "sentiment": null,
+  "urgency": 0.3,
+  "extra": {
+    "source": "ui",
+    "room": "chat"
+  }
+}
+

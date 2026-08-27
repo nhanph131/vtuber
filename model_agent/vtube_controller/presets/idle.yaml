@@ -1,0 +1,130 @@
+#cấu trúc:
+#segments:
+# -[time, value(randome)]
+
+
+motions:
+  - param_id: EyeOpenLeft #độ mở của mắt trái
+    segments:
+      - [0.0, [0.7,1.0]]
+      - [0.15, 0]
+      - [0.3, [0.8, 1.0]]
+    easing: linear
+
+  - param_id: EyeOpenRight #độ mở mắt phải
+    segments:
+      - [0.0, [0.7,1.0]]
+      - [0.15, 0]
+      - [0.3, [0.8, 1.0]]
+    easing: linear
+
+  - param_id: EyeRightX  #con ngươi cả hai mắt lên xuống
+    segments:
+      - [0.0, [-0.7, 0.7]]
+      - [0.1, 0]
+      - [1.4, 0]
+      - [1.5, [-0.7, 0.7]]
+      - [1.6, 0]
+      - [2.8, 0]
+      - [2.9, [-0.7, 0.7]]
+    easing: linear
+
+  - param_id: EyeRightY  #con ngươi cả 2 mắt sang trái và phải
+    segments:
+      - [0.0, [-0.7, 0.7]]
+      - [0.1, 0]
+      - [1.4, 0]
+      - [1.5, [-0.7, 0.7]]
+      - [1.6, 0]
+      - [2.8, 0]
+      - [2.9, [-0.7, 0.7]]
+    easing: linear
+
+  - param_id: MouthSmile #độ mở miệng 2 bên
+    segments:
+      - [0.0, [-0.7, 0.7]]
+      - [0.1, 0]
+      - [1.4, 0]
+      - [1.5, [-0.7, 0.7]]
+      - [1.6, 0]
+      - [2.8, 0]
+      - [2.9, [-0.7, 0.7]]
+    easing: linear
+
+  - param_id: MouthOpen #độ mở miệng trên dưới
+    segments:
+      - [0.0, [0.0, 0.7]]
+      - [0.1, 0]
+      - [1.4, 0]
+      - [1.5, [0.0, 0.7]]
+      - [1.6, 0]
+      - [2.8, 0]
+      - [2.9, [0.0, 0.7]]
+    easing: linear
+
+  - param_id: FaceAngleX #góc của mặt trái phải
+    segments:
+      - [0.0, [-15, 15]]
+      - [0.1, 0]
+      - [1, 0]
+      - [1.5, [-15, 15]]
+      - [2.0, 0]
+      - [2.8, 0]
+      - [3.5, [-15, 15]]
+    easing: linear
+
+  - param_id: FaceAngleY #góc của mặt trên dưới
+    segments:
+      - [0.0, [-15, 15]]
+      - [0.1, 0]
+      - [1, 0]
+      - [1.5, [-15, 15]]
+      - [2, 0]
+      - [2.8, 0]
+      - [3.5, [-15, 15]]
+    easing: linear
+
+  - param_id: FaceAngleZ #góc của mặt nghiêng đầu 2 bên
+    segments:
+      - [0.0, [-15, 15]]
+      - [0.1, 0]
+      - [1, 0]
+      - [1.5, [-15, 15]]
+      - [2, 0]
+      - [2.8, 0]
+      - [3.5, [-15, 15]]
+    easing: linear
+
+  - param_id: BrowRightY #góc của lông mày phải
+    segments:
+      - [0.0, [-0.7, 0.7]]
+      - [0.1, 0]
+      - [1.4, 0]
+      - [1.5, [-0.7, 0.7]]
+      - [1.6, 0]
+      - [2.8, 0]
+      - [2.9, [-0.7, 0.7]]
+    easing: linear
+
+  - param_id: BrowLeftY #góc của lông mày trái
+    segments:
+      - [0.0, [-0.7, 0.7]]
+      - [0.1, 0]
+      - [1.4, 0]
+      - [1.5, [-0.7, 0.7]]
+      - [1.6, 0]
+      - [2.8, 0]
+      - [2.9, [-0.7, 0.7]]
+    easing: linear
+
+  - param_id: Brows #độ mở của con ngươi (trợn mắt)
+    segments:
+      - [0.0, [-0.7, 0.7]]
+      - [0.1, 0]
+      - [1.4, 0]
+      - [1.5, [-0.7, 0.7]]
+      - [1.6, 0]
+      - [2.8, 0]
+      - [2.9, [-0.7, 0.7]]
+    easing: linear
+loop: true

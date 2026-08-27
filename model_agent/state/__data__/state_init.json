@@ -1,0 +1,23 @@
+{
+  "focus_level": 0.5, 
+  "certainty": 0.8,
+  "curiosity": 0.2,
+
+  "valence": 0.0,
+  "arousal": 0.2,
+  "affinity": 0.5,
+  "stress": 0.0,
+  "fatigue": 0.1,
+
+  "politeness": 0.9,
+  "assertiveness": 0.1,
+  "empathy": 0.8,
+  "response_latency_ms": 500,
+
+  "time_of_day": "morning",
+  "energy_level": 0.63,
+  "environment_noise": 0.05,
+  "interaction_mode": "idle",
+
+  "last_interaction": 1737369123
+}

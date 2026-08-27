@@ -1,0 +1,97 @@
+motions:
+  - param_id: EyeOpenLeft
+    segments:
+      - [0.0, [0.05, 0.12]]
+      - [0.4, [0.02, 0.08]]
+      - [0.8, [0.05, 0.12]]
+      - [1.2, [0.02, 0.08]]
+      - [1.6, [0.0, 0.0]]
+    easing: linear
+
+  - param_id: EyeOpenRight
+    segments:
+      - [0.0, [0.05, 0.12]]
+      - [0.4, [0.02, 0.08]]
+      - [0.8, [0.05, 0.12]]
+      - [1.2, [0.02, 0.08]]
+      - [1.6, [0.0, 0.0]]
+    easing: linear
+
+  - param_id: EyeRightX
+    segments:
+      - [0.0, [-0.05, 0.05]]
+      - [0.8, 0]
+      - [1.6, [-0.05, 0.05]]
+    easing: linear
+
+  - param_id: EyeRightY
+    segments:
+      - [0.0, [-0.05, 0.05]]
+      - [0.8, 0]
+      - [1.6, [-0.05, 0.05]]
+    easing: linear
+
+  - param_id: MouthSmile
+    segments:
+      - [0.0, [-0.15, -0.05]]
+      - [0.8, [-0.12, -0.04]]
+      - [1.6, [-0.15, -0.05]]
+    easing: linear
+
+  - param_id: MouthOpen
+    segments:
+      - [0.0, [0.04, 0.08]]
+      - [0.8, [0.02, 0.06]]
+      - [1.6, [0.04, 0.08]]
+    easing: linear
+
+  - param_id: FaceAngleY
+    segments:
+      - [0.0, [-3, -1]]
+      - [0.8, [-4, -2]]
+      - [1.6, [-3, -1]]
+    easing: linear
+
+  - param_id: FaceAngleX
+    segments:
+      - [0.0, [-14, -10]]
+      - [0.25, [10, 14]]
+      - [0.5, [-14, -10]]
+      - [0.75, [10, 14]]
+      - [1.0, [-12, -8]]
+      - [1.25, [8, 12]]
+      - [1.5, [-6, -3]]
+      - [1.75, [3, 6]]
+      - [2.0, 0]
+    easing: linear
+
+  - param_id: FaceAngleZ
+    segments:
+      - [0.0, [-2, 2]]
+      - [0.5, [-3, 3]]
+      - [1.0, [-2, 2]]
+      - [1.5, [-3, 3]]
+      - [2.0, [-2, 2]]
+    easing: linear
+
+  - param_id: BrowRightY
+    segments:
+      - [0.0, [-0.25, -0.1]]
+      - [0.8, [-0.2, -0.1]]
+      - [1.6, [-0.25, -0.1]]
+    easing: linear
+
+  - param_id: BrowLeftY
+    segments:
+      - [0.0, [-0.25, -0.1]]
+      - [0.8, [-0.2, -0.1]]
+      - [1.6, [-0.25, -0.1]]
+    easing: linear
+
+  - param_id: Brows
+    segments:
+      - [0.0, [-0.2, -0.05]]
+      - [0.8, [-0.15, -0.05]]
+      - [1.6, [-0.2, -0.05]]
+    easing: linear
+loop: true

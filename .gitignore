@@ -1,0 +1,13 @@
+app/
+.venv/
+__pycache__/
+
+*test*.py
+temp.txt
+
+model_agent/llm/__data__/.env
+model_agent/memory/__data__/__storage__/merged.json
+model_agent/memory/__storage__/expired/
+model_agent/memory/__storage__/memory.db
+
+model_agent/perception/__data__/perception_log.jsonl

@@ -1,0 +1,98 @@
+# State definitions (structured). Each state entry is an object with:
+#  - type: one of [range, enum, boolean, integer, percent]
+#  - min/max for range types
+#  - options for enum types
+#  - unit and description are optional metadata fields
+
+
+## Nhóm sinh lý giả lập
+##############################################
+focus_level:   # độ tập trung
+  type: range
+  min: 0.0
+  max: 1.0
+
+arousal:        #mức kích thích
+  type: range
+  min: 0.0
+  max: 1.0
+
+stress:         # stress
+  type: range
+  min: 0.0
+  max: 1.0
+
+fatigue:        # độ mệt mỏi
+  type: range
+  min: 0.0
+  max: 1.0
+
+energy_level:          # năng lượng
+  type: range
+  min: 0.0
+  max: 1.0
+
+## Nhóm cảm xúc quan hệ
+############################################
+
+certainty:     # độ chắc chắn
+  type: range
+  min: 0.0
+  max: 1.0
+
+curiosity:      # độ tò mò
+  type: range
+  min: 0.0
+  max: 1.0
+
+valence:      #cảm xúc tổng thể
+  type: range
+  min: -1.0
+  max: 1.0
+
+affinity:       # độ gắn bó
+  type: range
+  min: 0.0
+  max: 1.0
+
+## Nhóm tính cách 
+##############################################################
+
+politeness:      # độ lịch sự
+  type: range
+  min: 0.0
+  max: 1.0
+
+assertiveness:    # độ chủ động
+  type: range
+  min: 0.0
+  max: 1.0
+
+empathy:        # độ đồng cảm
+  type: range
+  min: 0.0
+  max: 1.0
+
+## Nhóm môi trường, runtime
+
+response_latency_ms:    # trễ phản hồi
+  type: range
+  min: 200
+  max: 2000
+  unit: ms
+
+time_of_day:          # thời gian trong ngày
+  type: enum
+  options: [early_morning, morning, afternoon, evening, night]
+
+environment_noise:      # nhiễu với môi trường
+  type: range
+  min: 0.0
+  max: 1.0
+
+interaction_mode:       # chế độ
+  type: enum
+  options: [idle, chat, listen]
+
+last_interaction:         # lần cuối tương tác
+  type: number

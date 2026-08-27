@@ -1,0 +1,141 @@
+visemes:
+
+  ai:  # A / AE / AY (há rộng, trung tính)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.9]
+        - [0.12, 0.9]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.25]
+        - [0.12, 0.25]
+
+  e:   # E / EH / EY (mở vừa, kéo môi nhẹ)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.65]
+        - [0.12, 0.65]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.4]
+        - [0.12, 0.4]
+
+  i:   # I / IH / IY (mở hẹp, cười rõ)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.35]
+        - [0.12, 0.35]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.55]
+        - [0.12, 0.55]
+
+  o:   # O / OW / OY (mở vừa, môi tròn vừa)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.7]
+        - [0.12, 0.7]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.2]
+        - [0.12, 0.2]
+
+  u:   # U / UW (mở nhỏ, môi tròn)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.35]
+        - [0.12, 0.35]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.15]
+        - [0.12, 0.15]
+
+  mbp: # M / B / P (khép môi hoàn toàn)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.05]
+        - [0.12, 0.05]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.05]
+        - [0.12, 0.05]
+
+  fv:  # F / V (cắn môi, mở hẹp)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.2]
+        - [0.12, 0.2]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.2]
+        - [0.12, 0.2]
+
+  l:   # L (mở vừa, môi trung tính)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.45]
+        - [0.12, 0.45]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.2]
+        - [0.12, 0.2]
+
+  wq:  # W (môi tròn, mở nhỏ)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.35]
+        - [0.12, 0.35]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.1]
+        - [0.12, 0.1]
+
+  r:   # R (mở nhỏ, môi hơi thu)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.35]
+        - [0.12, 0.35]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.15]
+        - [0.12, 0.15]
+
+  sz:  # S / Z (mở hẹp, trung tính)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.25]
+        - [0.12, 0.25]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.25]
+        - [0.12, 0.25]
+
+  tdth: # T / D / TH (mở hẹp, lưỡi chạm răng)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.35]
+        - [0.12, 0.35]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.15]
+        - [0.12, 0.15]
+
+  chjsh: # CH / J / SH (mở vừa, môi hơi tròn)
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.4]
+        - [0.12, 0.4]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.1]
+        - [0.12, 0.1]
+
+  sil: # silence / rest
+    - param_id: MouthOpen
+      segments:
+        - [0.0, 0.0]
+        - [0.12, 0.0]
+    - param_id: MouthSmile
+      segments:
+        - [0.0, 0.0]
+        - [0.12, 0.0]

@@ -1,0 +1,161 @@
+# Parts definitions for body controllers
+# Define allowable ranges for each parameter_id. Later processing will map
+# an `intensity` value (-1.0 .. 1.0) into an absolute `target` within these
+# min/max ranges.
+ranges:
+  EyeOpenLeft: [0.0, 1.0]
+  EyeOpenRight: [0.0, 1.0]
+  EyeRightX: [-1, 1]
+  EyeRightY: [-1, 1]
+  BrowLeftY: [0, 1]
+  BrowRightY: [0, 1]
+  Brows: [0.0, 1.0]
+  MouthSmile: [-1, 1]
+  MouthOpen: [0.0, 1.0]
+  FaceAngleX: [-30, 30]
+  FaceAngleY: [-20, 20]
+  FaceAngleZ: [-30, 30]
+
+parts:
+
+  eyes:
+    meta:
+      symmetry: bilateral
+      sides: [left, right]
+      default_side: both
+
+    param_map:
+      EyeOpen:
+        left: EyeOpenLeft
+        right: EyeOpenRight
+      EyeRightX: EyeRightX
+      EyeRightY: EyeRightY
+
+    intents:
+      open:
+        params:
+          EyeOpen:
+            duration: 0.15
+            target: 1.0
+
+      close:
+        params:
+          EyeOpen:
+            duration: 0.12
+            target: 0.0
+
+      blink:
+        easing: ease_in_out
+        sequence:
+          - intent: close
+            duration: 0.12
+          - intent: open
+            duration: 0.12
+
+      wink:
+        params:
+          EyeOpen:
+            duration: 0.15
+            target: 0.0
+        meta:
+          require_side: true
+
+  brows:
+    meta:
+      symmetry: bilateral
+      sides: [left, right]
+      default_side: both
+
+    param_map:
+      BrowY:
+        left: BrowLeftY
+        right: BrowRightY
+      Brows: Brows
+
+    intents:
+      raise:
+        params:
+          BrowY:
+            duration: 0.18
+            target: 1.0
+
+      lower:
+        params:
+          BrowY:
+            duration: 0.18
+            target: 0.0
+
+      frown:
+        params:
+          Brows:
+            duration: 0.22
+
+  mouth:
+    meta:
+      symmetry: center
+
+    param_map:
+      MouthSmile: MouthSmile
+      MouthOpen: MouthOpen
+
+    intents:
+      smile:
+        params:
+          MouthSmile:
+            duration: 0.25
+            target: 1
+
+      neutral:
+        params:
+          MouthSmile:
+            duration: 0.2
+            target: 0.0
+          MouthOpen:
+            duration: 0.15
+            target: 0.0
+
+      open:
+        params:
+          MouthOpen:
+            duration: 0.18
+            target: 1
+
+  face:
+    meta:
+      symmetry: center
+
+    param_map:
+      FaceAngleX: FaceAngleX
+      FaceAngleY: FaceAngleY
+      FaceAngleZ: FaceAngleZ
+
+    intents:
+      tilt_left:
+        params:
+          FaceAngleX:
+            duration: 0.25
+            bias: -1
+
+      tilt_right:
+        params:
+          FaceAngleX:
+            duration: 0.25
+            bias: 1
+
+      nod:
+        easing: ease_in_out
+        sequence:
+          - params:
+              FaceAngleY:
+                duration: 0.18
+                bias: -1
+          - params:
+              FaceAngleY:
+                duration: 0.28
+                bias: 1
+          - params:
+              FaceAngleY:
+                duration: 0.28
+                target: 0.0
+
+

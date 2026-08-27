@@ -1,0 +1,115 @@
+{
+  "modelLoaded": true,
+  "modelName": "huohuo",
+  "modelID": "73874dd354934c60a119e810a5bbfc5e",
+  "availableHotkeys": [
+    {
+      "name": "",
+      "type": "TriggerAnimation",
+      "description": "Triggers an animation",
+      "file": "haoqi.motion3.json",
+      "hotkeyID": "54e084190bab4a0780c97486fcc28f0b",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "",
+      "type": "TriggerAnimation",
+      "description": "Triggers an animation",
+      "file": "keshui.motion3.json",
+      "hotkeyID": "d1b38c2fc64d4838b0ab9036a1bd3b42",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "",
+      "type": "TriggerAnimation",
+      "description": "Triggers an animation",
+      "file": "linghun.motion3.json",
+      "hotkeyID": "412e310f4e2d4f17acdd0e9fb9739f4c",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "",
+      "type": "TriggerAnimation",
+      "description": "Triggers an animation",
+      "file": "qizi.motion3.json",
+      "hotkeyID": "df426355f25a4980a906a1b44559f7de",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "",
+      "type": "TriggerAnimation",
+      "description": "Triggers an animation",
+      "file": "yaotou.motion3.json",
+      "hotkeyID": "9abd2422cb2948d98fd50839ed6b9b06",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "",
+      "type": "TriggerAnimation",
+      "description": "Triggers an animation",
+      "file": "zhentou.motion3.json",
+      "hotkeyID": "90ea9c61fb3747caad9ec409b3926323",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "angry",
+      "type": "ToggleExpression",
+      "description": "Toggles an expression",
+      "file": "angry.exp3.json",
+      "hotkeyID": "e847c53f76134ccaa1deee423b65eb44",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "baozhen",
+      "type": "ToggleExpression",
+      "description": "Toggles an expression",
+      "file": "baozhen.exp3.json",
+      "hotkeyID": "5008ea7d26cc4a2d82833ba68a5b84a4",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "cry",
+      "type": "ToggleExpression",
+      "description": "Toggles an expression",
+      "file": "cry.exp3.json",
+      "hotkeyID": "a138cd5a02cf4bfd8f16bc5d85ec35c4",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "qizi1",
+      "type": "ToggleExpression",
+      "description": "Toggles an expression",
+      "file": "qizi1.exp3.json",
+      "hotkeyID": "5eb5d96574774ebfb5a2948b0715fa8e",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "qizi2",
+      "type": "ToggleExpression",
+      "description": "Toggles an expression",
+      "file": "qizi2.exp3.json",
+      "hotkeyID": "fe0f386d42f14353ab23a90298387b47",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    },
+    {
+      "name": "white eyes",
+      "type": "ToggleExpression",
+      "description": "Toggles an expression",
+      "file": "white eyes.exp3.json",
+      "hotkeyID": "b0e40c3cc1e444e19d047ec9100216be",
+      "keyCombination": [],
+      "onScreenButtonID": -1
+    }
+  ]
+}

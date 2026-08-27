@@ -1,0 +1,14 @@
+motions:
+  - param_id: EyeOpenLeft #độ mở của mắt trái
+    segments:
+      - [0.0, [0.88,1.0]]
+      - [0.15, 0]
+      - [0.3, [0.88, 1.0]]
+    easing: linear
+
+  - param_id: EyeOpenRight #độ mở mắt phải
+    segments:
+      - [0.0, [0.88,1.0]]
+      - [0.15, 0]
+      - [0.3, [0.88, 1.0]]
+    easing: linear

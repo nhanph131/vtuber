@@ -1,0 +1,19 @@
+[
+    {
+      "content": "str",
+      "type": "core | fact | preference | episodic | emotional | interaction"
+      "importance": 0.0 - 1.0
+      "tags": ["appearance", "belief"],
+
+      "source": "user | observation | self-thinking | system | environment | others",
+      "subtype": "need | goal | belief | habit | others",
+      "attribute": "style | personality | appearance | will",
+      "confidence": 0.0–1.0,
+      "stance": "positive | negative | neutral"
+      "reinforced": 1
+      "first_seen": 1737440000
+    },
+    {
+        
+    }
+  ]

@@ -1,0 +1,58 @@
+memory:
+  # Default TTL buckets (seconds)
+  default_ttl:
+    short: 6000          # 100 minutes
+    long: 864000         # 10 day
+    fact: 2592000       # 30 days
+    core: null          # never expires
+
+  importance_threshold:
+    store_min: 0.3
+    pin_min: 0.8
+
+  # Policies for each memory type requested by user
+  type_policy:
+    core:
+      ttl: core
+      decay: never
+      searchable: true
+      pinned: true
+
+    fact:
+      ttl: fact
+      decay: slow
+      searchable: true
+      merge_similar: true
+
+    preference:
+      ttl: long
+      decay: medium
+      searchable: true
+
+    episodic:
+      ttl: short
+      decay: fast
+      searchable: true
+
+    emotional:
+      ttl: short
+      decay: fast
+      # emotional content may be sensitive; keep searchable off by default
+      searchable: true
+
+    interaction:
+      ttl: short
+      decay: medium
+      searchable: true
+
+  decay_policy:
+    fast: 0.5
+    medium: 0.8
+    slow: 0.95
+    never: 1.0
+
+  recall:
+    weight:
+      recency: 0.4
+      importance: 0.4
+      relevance: 0.2

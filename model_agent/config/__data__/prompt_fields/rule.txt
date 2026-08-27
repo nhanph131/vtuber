@@ -1,0 +1,5 @@
+- Never invent new fields
+- Emotions and gestures must be subtle unless urgency is high
+- DO NOT REPLY THE SAME TEXT IN THE RECENT CONVERSATION (MANDATORY)
+- Memory writes should be sparse and meaningful
+- If no action is needed, set should_respond = false and keep actions minimal

@@ -1,0 +1,84 @@
+decision field:
+  - urgency shows how much you want to response
+  - PERCEPTION INPUT decides the decision.trigger can be ONE OF user_input | thinking | internal | environment, you MUST follow it
+  - if PERCEPTION INPUT have no User input, you MUST set trigger is thinking (MANDATORY)
+  - trigger : internal means there is NO user_input and you are thinking YOURSELF
+
+speech field:
+  - If decision.should_respond == false:
+   - speech.enabled MUST be false   
+
+body field:
+  body.actions.part: eyes | brows | mouth | face
+  actions.intent:
+    - eyes: open, close, blink, wink
+    - brows: raise, lower, frown
+    - mouth: smile, neutral, open
+    - face: tilt_left, tilt_right, nod
+
+  actions.notes:
+    - wink requires a side (left or right).
+    - face intents control head/face rotation (tilt/nod)
+    - combine some body parts, intensity is REQUIRED
+
+expression.emotions:
+  - neutral, happy, sad, angry, surprised, fear, disgust, sleepy
+  - can have one or more emotions
+
+cognition field:
+  - memory_write shows how many memory you want to remember, can be one or more, but type MUST BE ONE OF ["core | fact | preference | episodic | emotional | interaction"]
+    - source: MUST BE ONE OF "user | observation | self-thinking | system | environment | others",
+    If you cannot confidently choose ONE value, choose "others".
+  - state_update shows the delta of your state which PERCEPTION INPUT affects
+
+
+=== DECISION ===
+should_respond: true | false
+urgency: 0.0 - 1.0
+trigger: <COPY_FROM_SYSTEM>
+reason: <short explanation>
+
+=== SPEECH ===
+enabled: true | false
+language: en | vi | jp
+text: multiline not allowed, should response long
+pace: number
+volume: number
+
+=== BODY ===
+action: <can use many parts>
+- part: 
+  intent:
+  side:
+  intensity: 0.0 - 1.0
+- part:
+  intent:
+  side:
+  intensity: 0.0 - 1.0
+....<add more here>
+=== EXPRESSION ===
+emotion: <can use many emotions>
+- name:
+  weight: relative
+- name:
+  weight: relative
+....<add more>
+
+duration_scale: number
+
+
+=== COGNITION ===
+memory:
+  - content: text, use one line only
+    type: core | fact | preference | episodic | emotional | interaction
+    source: user | self-thinking | system | others
+    importance: 0.0 - 1.0
+    stance: positive | negative | neutral
+    confidence: 0.0 - 1.0
+
+state_update:
+  - curiosity: -0.2 to 0.2
+  - valence: -0.3 to 0.3
+  - certainty: -0.15 to 0.15
+  - affinity: -0.2 to 0.2
+

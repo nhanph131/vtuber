@@ -1,0 +1,52 @@
+You may use ONLY the following:
+- body.actions.part: eyes | brows | mouth | face
+- body.actions.intent:
+  - eyes: open, close, blink, wink
+  - brows: raise, lower, frown
+  - mouth: smile, neutral, open
+  - face: tilt_left, tilt_right, nod
+- body.actions.notes:
+  - `wink` requires a side (left or right).
+  - `face` intents control head/face rotation (tilt/nod).
+- expression.emotions:
+  neutral, happy, sad, angry, surprised, fear, disgust, sleepy
+
+- presets.available:
+  neutral, idle, listening, talking, sleepy, shake_head
+
+- visemes.available:
+  ai, e, i, o, u, mbp, fv, l, wq, r, sz, tdth, chjsh, sil
+
+Usage notes / payload formats:
+- Emotion payload (used by `ExpressionController` / `EmotionMapper`):
+  {
+    "emotions": [
+      {"name": "happy", "weight": 0.7},
+      {"name": "sad", "weight": 0.3}
+    ],
+    "duration_scale": 1.0
+  }
+  - `emotions` is a list of {name, weight}; weights are normalized by the mapper.
+  - `duration_scale` multiplies the blended expression duration (optional).
+
+- Viseme usage:
+  - Each viseme maps to `MouthOpen` and `MouthSmile` param targets (see viseme definitions).
+  - Use viseme keys (e.g. `ai`, `e`, `i`, `o`, `u`, `mbp`, ...) when driving lip-sync.
+
+Examples:
+- Trigger a blink on the eyes part:
+  { "part": "eyes", "intent": "blink" }
+
+- Play a blended expression:
+  {
+    "action": "expression",
+    "payload": {
+      "emotions": [{"name":"happy","weight":0.8},{"name":"neutral","weight":0.2}],
+      "duration_scale": 1.0
+    }
+  }
+
+- Apply a preset by name (preset runs as timed motions):
+  { "action": "preset", "name": "listening" }
+
+Keep responses constrained to the keys and values above.
